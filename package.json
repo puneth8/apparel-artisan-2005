@@ -1,0 +1,14 @@
+{
+  "name": "apparel-artisan-root",
+  "version": "1.0.0",
+  "description": "Apparel Artisan Full-Stack E-commerce Store",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "npx concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
